@@ -1,0 +1,35 @@
+Prediction_Timestamp,Service,Error,Root_Cause,Language,Trace_Available,Recovery_Action,Affected_Users,TTRS_Minutes,Predicted_Severity,Severity_Label
+2026-06-25 12:01:17,api-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,5000,240,P2,Medium
+2026-06-25 12:01:21,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,5000,240,P2,Medium
+2026-06-25 12:01:37,redis-cache,HTTP500InternalServerError,Database,Nginx,Yes,Deploy the code fix and restart the service,49380,240,P3,Low
+2026-06-25 12:03:27,redis-cache,HTTP500InternalServerError,Database,Nginx,Yes,Deploy the code fix and restart the service,49380,240,P3,Low
+2026-06-25 12:03:53,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,5000,240,P2,Medium
+2026-06-25 12:05:07,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,5000,240,P2,Medium
+2026-06-25 12:05:20,file-upload-service,ConnectionTimeout,Memory,Go,Yes,Deploy the code fix and restart the service,5000,1089,P3,Low
+2026-06-25 12:25:41,file-storage,DeadlockDetected,Database,Python,Yes,Deploy the code fix and restart the service,5000,240,P3,Low
+2026-06-26 19:09:04,api-gateway,DiskSpaceFull,Code,Java,Yes,Update the configuration and reload the service,17327,240,P3,Low
+2026-06-27 17:18:14,file-upload-service,HighMemoryPressure,Memory,Node.Js,Yes,Increase the database connection pool size,5000,240,P3,Low
+2026-06-27 17:19:10,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,59019,282,P1,High
+2026-06-27 17:19:45,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,58667,939,P3,Low
+2026-06-27 17:20:18,redis-cache,OutOfMemoryError,Database,Python,No,Rebuild the database index,5000,240,P2,Medium
+2026-06-27 17:39:42,redis-cache,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,41428,240,P3,Low
+2026-06-27 17:40:29,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,65879,240,P1,High
+2026-06-27 17:55:38,auth-service,RateLimitExceeded,Memory,Postgresql,No,Implement retry logic,69222,240,P1,High
+2026-06-27 17:59:57,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,41604,669,P3,Low
+2026-06-27 18:04:55,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,41604,669,P3,Low
+2026-06-27 18:14:38,order-service,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,61995,240,P3,Low
+2026-06-27 18:24:42,payment-gateway,ConnectionTimeout,Network,Nginx,Yes,Perform database failover,25855,240,P1,High
+2026-06-27 18:27:04,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,27479,240,P1,High
+2026-06-27 18:27:11,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,1,240,P2,Medium
+2026-06-27 18:27:19,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,3385,240,P2,Medium
+2026-06-27 18:27:27,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,13672,240,P1,High
+2026-06-27 18:27:36,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,26667,240,P1,High
+2026-06-27 18:27:43,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,53468,240,P1,High
+2026-06-27 18:27:49,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,59694,240,P1,High
+2026-06-27 18:27:57,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,73230,240,P1,High
+2026-06-27 18:28:04,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,73230,536,P3,Low
+2026-06-27 18:28:13,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,50219,1306,P3,Low
+2026-06-27 18:28:22,payment-gateway,ConnectionTimeout,Database,Python,Yes,Deploy the code fix and restart the service,20440,1306,P3,Low
+2026-06-27 18:42:39,payment-gateway,ConnectionTimeout,Database,Python,Yes,Review connection pool settings,5000,240,P2,Medium,Increase the database connection pool size | Review connection pool settings and implement retry logic | Terminate long-running database queries
+2026-06-27 18:43:39,cdn-edge,ConnectionTimeout,Memory,Java,Yes,Investigate the memory leak and restart the pod,5000,240,P2,Medium,Implement retry logic | Increase resource allocation limits | Review and optimize network configuration
+2026-06-27 18:45:22,payment-gateway,ConnectionTimeout,Database,Python,Yes,Review connection pool settings and implement retry logic,5000,240,P2,Medium
